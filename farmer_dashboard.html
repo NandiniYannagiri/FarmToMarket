@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmer Dashboard</title>
+</head>
+<body>
+    <h2 style="text-align:center;">Farmer Dashboard</h2>
+    <table border="1" style="margin:auto;">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Mobile Number</th>
+            <th>Farm Name</th>
+        </tr>
+        {% for farmer in farmers %}
+        <tr>
+            <td>{{ farmer.id }}</td>
+            <td>{{ farmer.name }}</td>
+            <td>{{ farmer.mobile_number }}</td>
+            <td>{{ farmer.farm_name }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

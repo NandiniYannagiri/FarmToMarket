@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buyer Dashboard</title>
+</head>
+<body>
+    <h2 style="text-align:center;">Buyer Dashboard</h2>
+    <table border="1" style="margin:auto;">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Mobile Number</th>
+        </tr>
+        {% for buyer in buyers %}
+        <tr>
+            <td>{{ buyer.id }}</td>
+            <td>{{ buyer.name }}</td>
+            <td>{{ buyer.mobile_number }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
